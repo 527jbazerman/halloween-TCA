@@ -184,3 +184,67 @@ body {
         transform: scale(0.8);
     }
 }
+/* Goblet base and cup */
+#goblet {
+    position: absolute;
+    bottom: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 1;
+}
+
+#goblet .cup {
+    width: 80px;
+    height: 60px;
+    background: #8b5e3c;
+    /* bronze/goblet color */
+    border-radius: 0 0 20px 20px;
+    border-top: 10px solid #cfa97c;
+    position: relative;
+    z-index: 2;
+}
+
+/* Stem of the goblet */
+#goblet::before {
+    content: '';
+    position: absolute;
+    bottom: 60px;
+    width: 20px;
+    height: 40px;
+    background: #8b5e3c;
+    border-radius: 10px;
+    z-index: 1;
+}
+
+/* Candies inside goblet */
+#goblet .candy {
+    position: absolute;
+    bottom: 60px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    z-index: 3;
+}
+
+#goblet .candy1 {
+    background: red;
+    left: 15px;
+    top: 10px;
+}
+
+#goblet .candy2 {
+    background: yellow;
+    left: 35px;
+    top: 5px;
+}
+
+#goblet .candy3 {
+    background: green;
+    left: 55px;
+    top: 15px;
+}
